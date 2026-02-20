@@ -1,0 +1,2720 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AAISM MasterClass — Certified AI Security Expert | DestCert</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <style>
+      :root {
+        --text: #e6e7ea;
+        --pink: #f473b9;
+        --gold: #ffcb45;
+        --purple-start: #6841fb;
+        --purple-mid: #b041fa;
+        --purple-end: #de4bc6;
+        --gold-start: #e26141;
+        --gold-end: #e7c64d;
+        --bg1: #1a153e;
+        --bg2: #151133;
+        --bg3: #140e3f;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family:
+          "Proxima Nova",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        background: var(--bg1);
+        color: var(--text);
+        line-height: 1.7;
+        overflow-x: hidden;
+      }
+
+      /* Section */
+      .section {
+        padding: 100px 0;
+        position: relative;
+      }
+
+      .section-bg {
+        position: absolute;
+        inset: 0;
+        background-size: cover;
+        background-position: center;
+        opacity: 0.4;
+        z-index: 0;
+      }
+
+      .section-content {
+        position: relative;
+        z-index: 1;
+      }
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--text);
+      }
+
+      h1 {
+        font-size: clamp(2.5rem, 5vw, 4.5rem);
+        font-weight: 900;
+        letter-spacing: -0.03em;
+      }
+
+      h2 {
+        font-size: clamp(2rem, 4vw, 3.2rem);
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.05;
+      }
+
+      h3 {
+        font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+        font-weight: 700;
+      }
+
+      p {
+        font-size: 1.05rem;
+        line-height: 1.75;
+        color: rgba(230, 231, 234, 0.85);
+      }
+
+      .gradient-purple {
+        background: linear-gradient(
+          110deg,
+          var(--purple-start),
+          var(--purple-mid),
+          var(--purple-end)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .gradient-gold {
+        background: linear-gradient(110deg, var(--gold-start), var(--gold-end));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      /* Container */
+      .container {
+        max-width: 1240px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      .container-narrow {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* Section */
+      .section {
+        padding: 100px 0;
+        position: relative;
+      }
+
+      /* Navigation - Floating Style */
+      .nav {
+        position: fixed;
+        top: 24px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 1000;
+        width: calc(100% - 48px);
+        max-width: 1200px;
+        background: rgba(21, 17, 51, 0.8);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(176, 65, 250, 0.2);
+        border-radius: 100px;
+        padding: 12px 24px;
+        transition: all 0.3s ease;
+      }
+
+      .nav.scrolled {
+        background: rgba(21, 17, 51, 0.95);
+        border-color: rgba(176, 65, 250, 0.3);
+        box-shadow: 0 8px 32px rgba(104, 65, 251, 0.2);
+      }
+
+      .nav-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .nav-logo {
+        font-size: 1.4rem;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+      }
+
+      .nav-logo span {
+        color: var(--purple-mid);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 32px;
+        align-items: center;
+      }
+
+      .nav-links a {
+        color: rgba(230, 231, 234, 0.7);
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.95rem;
+        transition: color 0.2s;
+      }
+
+      .nav-links a:hover {
+        color: var(--text);
+      }
+
+      /* Buttons */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 16px 32px;
+        border-radius: 100px;
+        font-weight: 700;
+        font-size: 1rem;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+
+      .btn-primary {
+        background: linear-gradient(
+          135deg,
+          var(--purple-start),
+          var(--purple-mid)
+        );
+        color: #fff;
+        box-shadow: 0 10px 40px rgba(104, 65, 251, 0.4);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 15px 50px rgba(104, 65, 251, 0.6);
+      }
+
+      .btn-secondary {
+        background: transparent;
+        color: var(--gold);
+        border: 2px solid var(--gold);
+      }
+
+      .btn-secondary:hover {
+        background: rgba(255, 203, 69, 0.1);
+        transform: translateY(-2px);
+      }
+
+      .btn-group {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-top: 32px;
+      }
+
+      /* Hero - Centered Design */
+      #hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 120px;
+        padding-bottom: 80px;
+        position: relative;
+        background: var(--bg1);
+        overflow: hidden;
+      }
+
+      #hero::before {
+        content: "";
+        position: absolute;
+        width: 800px;
+        height: 800px;
+        background: radial-gradient(
+          circle,
+          rgba(104, 65, 251, 0.2) 0%,
+          transparent 70%
+        );
+        top: -200px;
+        right: -200px;
+        border-radius: 50%;
+        animation: pulse 8s ease-in-out infinite;
+      }
+
+      #hero::after {
+        content: "";
+        position: absolute;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(
+          circle,
+          rgba(226, 97, 65, 0.15) 0%,
+          transparent 70%
+        );
+        bottom: -200px;
+        left: -200px;
+        border-radius: 50%;
+      }
+
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 0.2; }
+        50% { transform: scale(1.1); opacity: 0.3; }
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        max-width: 1000px;
+      }
+
+      .hero-visual {
+        display: none;
+      }
+
+      /* Hero Stats - Bottom Display */
+      .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 32px;
+        margin-top: 60px;
+        padding-top: 40px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .hero-stat-item {
+        text-align: center;
+      }
+
+      .hero-stat-number {
+        font-size: 2.5rem;
+        font-weight: 900;
+        background: linear-gradient(90deg, var(--gold), var(--gold-end));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 8px;
+      }
+
+      .hero-stat-label {
+        font-size: 0.9rem;
+        color: rgba(230, 231, 234, 0.6);
+      }
+
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 28px;
+        background: rgba(104, 65, 251, 0.15);
+        border: 1px solid rgba(176, 65, 250, 0.3);
+        border-radius: 100px;
+        font-size: 0.95rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--purple-mid);
+        margin-bottom: 32px;
+      }
+
+      .hero-title {
+        margin-bottom: 40px;
+        line-height: 1.05;
+        font-size: clamp(3rem, 6vw, 4rem);
+      }
+
+      .hero-subtitle {
+        font-size: 1.5rem;
+        margin: 0 auto 24px;
+        max-width: 900px;
+        color: var(--text);
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .hero-description {
+        margin: 0 auto 20px;
+        max-width: 850px;
+        font-size: 1.15rem;
+        line-height: 1.5;
+      }
+
+      .btn-group {
+        justify-content: center;
+        margin-top: 48px;
+      }
+
+      /* Floating Stats Cards */
+      .stat-cards {
+        display: grid;
+        gap: 16px;
+      }
+
+      .stat-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 24px;
+        backdrop-filter: blur(10px);
+        transition: all 0.3s ease;
+      }
+
+      .stat-card:hover {
+        transform: translateX(-8px);
+        border-color: rgba(176, 65, 250, 0.4);
+        box-shadow: 0 10px 40px rgba(104, 65, 251, 0.2);
+      }
+
+      .stat-card:nth-child(1) {
+        border-left: 3px solid var(--purple-mid);
+      }
+
+      .stat-card:nth-child(2) {
+        border-left: 3px solid var(--gold);
+      }
+
+      .stat-card:nth-child(3) {
+        border-left: 3px solid var(--pink);
+      }
+
+      .stat-number {
+        font-size: 2.5rem;
+        font-weight: 900;
+        background: linear-gradient(90deg, var(--gold), var(--gold-end));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 8px;
+      }
+
+      .stat-label {
+        font-size: 0.9rem;
+        color: rgba(230, 231, 234, 0.6);
+      }
+
+      /* Trust Ticker */
+      .trust-ticker {
+        padding: 32px 0;
+        background: rgba(255, 255, 255, 0.02);
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        overflow: hidden;
+      }
+
+      .ticker-content {
+        display: flex;
+        gap: 40px;
+        animation: scroll 30s linear infinite;
+        width: max-content;
+      }
+
+      @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+
+      .ticker-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 24px;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 100px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      .ticker-item i {
+        color: var(--gold);
+      }
+
+      /* Testimonials - Card Carousel Style */
+      .testimonials-section {
+        padding: 80px 0;
+        background: rgba(255, 255, 255, 0.02);
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .testimonials-carousel {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 48px;
+      }
+
+      .testimonial-card {
+        padding: 32px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 24px;
+        transition: all 0.3s ease;
+      }
+
+      .testimonial-card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(176, 65, 250, 0.3);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      }
+
+      .stars {
+        color: var(--gold);
+        margin-bottom: 16px;
+        font-size: 0.9rem;
+      }
+
+      .testimonial-text {
+        font-style: italic;
+        font-size: 0.95rem;
+        color: rgba(230, 231, 234, 0.8);
+        margin-bottom: 16px;
+        line-height: 1.7;
+      }
+
+      .testimonial-author {
+        font-size: 0.85rem;
+        color: rgba(230, 231, 234, 0.5);
+      }
+
+      /* Section Headers - Centered with Underline */
+      .section-header {
+        text-align: center;
+        max-width: 900px;
+        margin: 0 auto 60px;
+        position: relative;
+        padding-bottom: 24px;
+      }
+
+      .section-header::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background: linear-gradient(90deg, var(--purple-start), var(--purple-mid));
+        border-radius: 2px;
+      }
+
+      .section-subtitle {
+        font-size: 1.1rem;
+        color: rgba(230, 231, 234, 0.7);
+        margin-top: 16px;
+      }
+
+      /* Bento Grid Layout for Features */
+      .bento-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 60px;
+      }
+
+      .bento-item {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 24px;
+        padding: 36px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .bento-item:hover {
+        transform: translateY(-4px);
+        border-color: rgba(176, 65, 250, 0.4);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      }
+
+      .bento-item.large {
+        grid-column: span 2;
+      }
+
+      .bento-item.tall {
+        grid-row: span 2;
+      }
+
+      .bento-icon {
+        width: 64px;
+        height: 64px;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        margin-bottom: 24px;
+      }
+
+      .bento-icon-purple {
+        background: rgba(104, 65, 251, 0.2);
+        border: 1px solid rgba(176, 65, 250, 0.3);
+        color: var(--purple-mid);
+      }
+
+      .bento-icon-gold {
+        background: rgba(231, 198, 77, 0.15);
+        border: 1px solid rgba(231, 198, 77, 0.3);
+        color: var(--gold);
+      }
+
+      .bento-icon-pink {
+        background: rgba(244, 115, 185, 0.15);
+        border: 1px solid rgba(244, 115, 185, 0.3);
+        color: var(--pink);
+      }
+
+      .bento-title {
+        font-size: 1.3rem;
+        margin-bottom: 16px;
+        color: var(--text);
+      }
+
+      .bento-text {
+        font-size: 0.98rem;
+        line-height: 1.7;
+      }
+
+      /* Video Player - Immersive Style */
+      .video-container {
+        position: relative;
+        margin: 60px 0;
+        border-radius: 32px;
+        overflow: hidden;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+      }
+
+      .video-player {
+        aspect-ratio: 16/9;
+        background: linear-gradient(
+          135deg,
+          rgba(104, 65, 251, 0.2),
+          rgba(226, 97, 65, 0.15)
+        );
+        border: 2px solid rgba(176, 65, 250, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        position: relative;
+        transition: all 0.3s ease;
+      }
+
+      .video-player:hover {
+        border-color: rgba(176, 65, 250, 0.5);
+      }
+
+      .play-button {
+        width: 90px;
+        height: 90px;
+        background: linear-gradient(
+          135deg,
+          var(--purple-start),
+          var(--purple-mid)
+        );
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        color: #fff;
+        box-shadow: 0 15px 50px rgba(176, 65, 250, 0.6);
+        transition: all 0.3s ease;
+      }
+
+      .video-player:hover .play-button {
+        transform: scale(1.1);
+      }
+
+      .video-label {
+        position: absolute;
+        bottom: 24px;
+        left: 24px;
+        background: rgba(0, 0, 0, 0.8);
+        backdrop-filter: blur(10px);
+        padding: 12px 20px;
+        border-radius: 12px;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      /* Alternating Content Layout */
+      .content-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        margin: 60px 0;
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+        align-items: center;
+      }
+
+      .content-row.reverse {
+        direction: ltr;
+      }
+
+      .content-row.reverse > * {
+        direction: ltr;
+      }
+
+      .content-visual {
+        background: rgba(104, 65, 251, 0.08);
+        border: 1px solid rgba(176, 65, 250, 0.25);
+        border-radius: 24px;
+        padding: 48px;
+        position: relative;
+      }
+
+      /* Highlight Panel - Card Style */
+      .highlight-panel {
+        background: linear-gradient(
+          135deg,
+          rgba(104, 65, 251, 0.1),
+          rgba(226, 97, 65, 0.05)
+        );
+        border: 1px solid rgba(176, 65, 250, 0.25);
+        border-radius: 24px;
+        padding: 48px;
+        margin: 40px 0;
+        position: relative;
+      }
+
+      .highlight-panel::before {
+        content: none;
+      }
+
+      .info-box {
+        background: rgba(231, 198, 77, 0.08);
+        border: 1px solid rgba(231, 198, 77, 0.25);
+        border-left: 4px solid var(--gold);
+        border-radius: 16px;
+        padding: 24px 28px;
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+      }
+
+      .info-box i {
+        color: var(--gold);
+        font-size: 1.3rem;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+
+      /* Check List */
+      .check-list {
+        list-style: none;
+        margin: 24px 0;
+      }
+
+      .check-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 14px;
+        font-size: 1rem;
+      }
+
+      .check-list li i {
+        color: var(--gold);
+        margin-top: 4px;
+        flex-shrink: 0;
+      }
+
+      /* Timeline Design for Study Pace */
+      .timeline-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+        margin-top: 60px;
+      }
+
+      .timeline-item {
+        padding: 36px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 24px;
+        transition: all 0.3s ease;
+        position: relative;
+        text-align: center;
+      }
+
+      .timeline-item:hover {
+        transform: translateY(-8px);
+        border-color: rgba(176, 65, 250, 0.4);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      }
+
+      .timeline-icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.8rem;
+        margin: 0 auto 24px;
+      }
+
+      .timeline-item:nth-child(1) .timeline-icon {
+        background: rgba(104, 65, 251, 0.2);
+        border: 1px solid rgba(176, 65, 250, 0.3);
+        color: var(--purple-mid);
+      }
+
+      .timeline-item:nth-child(2) .timeline-icon {
+        background: rgba(231, 198, 77, 0.15);
+        border: 1px solid rgba(231, 198, 77, 0.3);
+        color: var(--gold);
+      }
+
+      .timeline-item:nth-child(3) .timeline-icon {
+        background: rgba(244, 115, 185, 0.15);
+        border: 1px solid rgba(244, 115, 185, 0.3);
+        color: var(--pink);
+      }
+
+      .timeline-content h3 {
+        margin-bottom: 12px;
+      }
+
+      /* Pricing - Modern Card Design */
+      .pricing-section {
+        padding: 100px 0;
+        background: var(--bg2);
+        position: relative;
+      }
+
+      .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+        margin-top: 60px;
+      }
+
+      .pricing-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 24px;
+        padding: 44px 36px;
+        position: relative;
+        transition: all 0.3s ease;
+      }
+
+      .pricing-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+      }
+
+      .pricing-card.featured {
+        border-color: rgba(176, 65, 250, 0.5);
+        background: rgba(104, 65, 251, 0.08);
+        transform: scale(1.05);
+        box-shadow: 0 20px 60px rgba(104, 65, 251, 0.3);
+      }
+
+      .pricing-card.featured:hover {
+        transform: scale(1.05) translateY(-8px);
+      }
+
+      .pricing-badge {
+        position: absolute;
+        top: -14px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: linear-gradient(
+          90deg,
+          var(--purple-start),
+          var(--purple-mid)
+        );
+        color: #fff;
+        padding: 6px 16px;
+        border-radius: 100px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+
+      .pricing-tier {
+        font-size: 1.5rem;
+        font-weight: 800;
+        margin-bottom: 8px;
+      }
+
+      .pricing-description {
+        font-size: 0.9rem;
+        color: rgba(230, 231, 234, 0.6);
+        margin-bottom: 24px;
+      }
+
+      .pricing-amount {
+        font-size: 3rem;
+        font-weight: 900;
+        background: linear-gradient(
+          90deg,
+          var(--purple-start),
+          var(--purple-mid)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin: 24px 0;
+      }
+
+      .pricing-features {
+        list-style: none;
+        margin: 28px 0;
+      }
+
+      .pricing-features li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 14px;
+        font-size: 0.95rem;
+      }
+
+      .pricing-features li i {
+        color: var(--gold);
+        margin-top: 4px;
+        flex-shrink: 0;
+      }
+
+      .pricing-features li.highlight {
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .pricing-features li.highlight i {
+        color: var(--pink);
+      }
+
+      /* Bonus Cards - 2 Column Grid */
+      .bonus-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        margin-top: 60px;
+      }
+
+      .bonus-card {
+        padding: 40px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 24px;
+        transition: all 0.3s ease;
+        position: relative;
+      }
+
+      .bonus-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      }
+
+      .bonus-card:nth-child(1) {
+        border-color: rgba(104, 65, 251, 0.3);
+        background: rgba(104, 65, 251, 0.06);
+      }
+
+      .bonus-card:nth-child(2) {
+        border-color: rgba(231, 198, 77, 0.3);
+        background: rgba(226, 97, 65, 0.06);
+      }
+
+      .bonus-card:nth-child(3) {
+        border-color: rgba(244, 115, 185, 0.3);
+        background: rgba(244, 115, 185, 0.06);
+      }
+
+      .bonus-card:nth-child(4) {
+        border-color: rgba(222, 75, 198, 0.3);
+        background: rgba(176, 65, 250, 0.06);
+      }
+
+      .bonus-icon-large {
+        width: 100px;
+        height: 100px;
+        border-radius: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+        flex-shrink: 0;
+        margin: 0 auto 24px;
+      }
+
+      .bonus-card:nth-child(1) .bonus-icon-large {
+        background: rgba(104, 65, 251, 0.2);
+        border: 1px solid rgba(176, 65, 250, 0.35);
+        color: var(--purple-mid);
+      }
+
+      .bonus-card:nth-child(2) .bonus-icon-large {
+        background: rgba(231, 198, 77, 0.15);
+        border: 1px solid rgba(231, 198, 77, 0.35);
+        color: var(--gold);
+      }
+
+      .bonus-card:nth-child(3) .bonus-icon-large {
+        background: rgba(244, 115, 185, 0.15);
+        border: 1px solid rgba(244, 115, 185, 0.3);
+        color: var(--pink);
+      }
+
+      .bonus-card:nth-child(4) .bonus-icon-large {
+        background: rgba(176, 65, 250, 0.18);
+        border: 1px solid rgba(222, 75, 198, 0.35);
+        color: var(--purple-end);
+      }
+
+      .bonus-number {
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: rgba(230, 231, 234, 0.4);
+        margin-bottom: 8px;
+      }
+
+      .bonus-title {
+        font-size: 1.4rem;
+        margin-bottom: 16px;
+      }
+
+      .bonus-description {
+        font-size: 0.98rem;
+        line-height: 1.75;
+      }
+
+      /* FAQ - Accordion Style */
+      .faq-container {
+        max-width: 900px;
+        margin: 60px auto 0;
+      }
+
+      .faq-item {
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 16px;
+        margin-bottom: 16px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+
+      .faq-item.active {
+        border-color: rgba(176, 65, 250, 0.3);
+      }
+
+      .faq-question {
+        padding: 24px 28px;
+        background: rgba(255, 255, 255, 0.05);
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        font-weight: 600;
+        font-size: 1.05rem;
+        transition: background 0.3s;
+      }
+
+      .faq-question:hover {
+        background: rgba(104, 65, 251, 0.08);
+      }
+
+      .faq-icon {
+        color: var(--purple-mid);
+        flex-shrink: 0;
+        transition: transform 0.3s;
+      }
+
+      .faq-item.active .faq-icon {
+        transform: rotate(45deg);
+      }
+
+      .faq-answer {
+        padding: 0 28px;
+        max-height: 0;
+        overflow: hidden;
+        transition:
+          max-height 0.3s ease,
+          padding 0.3s ease;
+        font-size: 0.98rem;
+        line-height: 1.75;
+        color: rgba(230, 231, 234, 0.75);
+      }
+
+      .faq-item.active .faq-answer {
+        padding: 0 28px 24px 28px;
+        max-height: 500px;
+      }
+
+      /* Guarantee Badge Design */
+      .guarantee-section {
+        padding: 100px 0;
+        background: linear-gradient(135deg, var(--bg3) 0%, var(--bg1) 100%);
+      }
+
+      .guarantee-content {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .guarantee-badge {
+        text-align: center;
+        margin-bottom: 48px;
+      }
+
+      .guarantee-badge i {
+        font-size: 6rem;
+        background: linear-gradient(
+          135deg,
+          var(--purple-start),
+          var(--purple-mid)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        display: block;
+        animation: float 3s ease-in-out infinite;
+      }
+
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+      }
+
+      /* Instructors - Profile Cards */
+      .instructor-grid {
+        display: grid;
+        gap: 32px;
+        margin-top: 60px;
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .instructor-card {
+        background: rgba(104, 65, 251, 0.08);
+        border: 1px solid rgba(176, 65, 250, 0.25);
+        border-radius: 24px;
+        padding: 48px;
+        text-align: center;
+        position: relative;
+        transition: all 0.3s ease;
+      }
+
+      .instructor-card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(176, 65, 250, 0.4);
+        box-shadow: 0 20px 60px rgba(104, 65, 251, 0.2);
+      }
+
+      .instructor-avatars {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        margin-bottom: 24px;
+      }
+
+      .avatar {
+        width: 100px;
+        height: 100px;
+        border-radius: 24px;
+        background: linear-gradient(
+          135deg,
+          var(--purple-start),
+          var(--purple-mid)
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        font-weight: 900;
+        color: #fff;
+        box-shadow: 0 10px 40px rgba(104, 65, 251, 0.4);
+      }
+
+      .avatar.gold {
+        background: linear-gradient(135deg, var(--gold-start), var(--gold-end));
+        box-shadow: 0 10px 40px rgba(226, 97, 65, 0.4);
+      }
+
+      .instructor-info h3 {
+        margin-bottom: 20px;
+        font-size: 1.8rem;
+        background: linear-gradient(90deg, var(--gold-start), var(--gold-end));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .instructor-info p {
+        text-align: center;
+        line-height: 1.7;
+      }
+
+      /* Footer */
+      footer {
+        padding: 40px 0;
+        background: var(--bg3);
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+        text-align: center;
+      }
+
+      footer p {
+        font-size: 0.9rem;
+        color: rgba(230, 231, 234, 0.5);
+      }
+
+      footer a {
+        color: var(--purple-mid);
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      /* Responsive */
+      @media (max-width: 1024px) {
+        .content-row,
+        .instructor-card,
+        .guarantee-content {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+
+        .bento-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .bento-item.large,
+        .bento-item.tall {
+          grid-column: span 1;
+          grid-row: span 1;
+        }
+
+        .pricing-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .pricing-card.featured {
+          transform: scale(1);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .section {
+          padding: 60px 0;
+        }
+
+        .nav {
+          top: 12px;
+          width: calc(100% - 24px);
+          border-radius: 20px;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .bento-grid,
+        .testimonials-carousel {
+          grid-template-columns: 1fr;
+        }
+
+        .timeline-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .bonus-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .bonus-card {
+          padding: 28px 24px;
+        }
+
+        .bonus-icon-large {
+          width: 80px;
+          height: 80px;
+          font-size: 2rem;
+        }
+
+        .instructor-avatars {
+          justify-content: center;
+        }
+
+        .guarantee-badge i {
+          font-size: 6rem;
+        }
+      }
+
+      @media (max-width: 640px) {
+        h1 {
+          font-size: 2.2rem;
+        }
+
+        h2 {
+          font-size: 1.8rem;
+        }
+
+        .btn-group {
+          flex-direction: column;
+        }
+
+        .btn {
+          width: 100%;
+          justify-content: center;
+        }
+
+        .hero-stats {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="nav">
+      <div class="nav-content">
+        <div class="nav-logo">AAISM<span>+</span></div>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="#enroll" class="btn btn-primary">Enroll Now</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-shield-alt"></i>
+            <span>AI Security Leadership</span>
+          </div>
+          <h1 class="hero-title" style="color: #E6E7EA;">
+            <span class="gradient-purple">The Easiest Way</span> to Pass the AAISM Exam and Become a <span class="gradient-purple">Certified AI Security Expert</span>
+          </h1>
+          <p class="hero-subtitle">
+            ISACA's AAISM is the only certification that proves you can manage
+            AI security; exclusively available to professionals who hold CISSP
+            or CISM.
+          </p>
+          <p class="hero-description">
+            The same proven system has helped 93.6% of our CISSP, CCSP, and CISM
+            students pass on their first attempt. The MasterClass gives you a
+            fully adaptive study system that eliminates wasted effort, adjusts
+            to your real progress, and keeps your workload balanced until exam
+            day.
+          </p>
+          <p class="hero-description">
+            Get certified while the window is still open—before every security
+            professional realizes they need this credential.
+          </p>
+          <div class="btn-group">
+            <a href="#enroll" class="btn btn-primary">
+              <i class="fas fa-rocket"></i>
+              Start Learning Today
+            </a>
+            <a href="#features" class="btn btn-secondary">
+              <i class="fas fa-play-circle"></i>
+              Watch Demo
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat-item">
+              <div class="hero-stat-number">93.6%</div>
+              <div class="hero-stat-label">Pass Rate</div>
+            </div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-number">5,000+</div>
+              <div class="hero-stat-label">Students Certified</div>
+            </div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-number">4.9/5</div>
+              <div class="hero-stat-label">Trustpilot Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Ticker -->
+    <section class="trust-ticker">
+      <div class="ticker-content">
+        <div class="ticker-item">
+          <i class="fas fa-star"></i>
+          <span>Trustpilot 5-Star Rating</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fas fa-user-graduate"></i>
+          <span>93.6% Pass Rate</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fas fa-certificate"></i>
+          <span>Thousands Certified</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fab fa-microsoft"></i>
+          <span>Microsoft</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fab fa-amazon"></i>
+          <span>Amazon</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fab fa-google"></i>
+          <span>Google</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fab fa-apple"></i>
+          <span>Apple</span>
+        </div>
+        <!-- Duplicate for infinite scroll -->
+        <div class="ticker-item">
+          <i class="fas fa-star"></i>
+          <span>Trustpilot 5-Star Rating</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fas fa-user-graduate"></i>
+          <span>93.6% Pass Rate</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fas fa-certificate"></i>
+          <span>Thousands Certified</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fab fa-microsoft"></i>
+          <span>Microsoft</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fab fa-amazon"></i>
+          <span>Amazon</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fab fa-google"></i>
+          <span>Google</span>
+        </div>
+        <div class="ticker-item">
+          <i class="fab fa-apple"></i>
+          <span>Apple</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Security Professionals Say</h2>
+        </div>
+        <div class="testimonials-carousel">
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "The adaptive system knew exactly where I needed help and saved me
+              weeks of study time."
+            </p>
+            <p class="testimonial-author">— Security Manager, Fortune 500</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Passed on my first attempt. The MindMap videos made everything
+              click."
+            </p>
+            <p class="testimonial-author">— CISO, Financial Services</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Best certification prep I've ever used. Joseph's teaching style
+              is incredibly clear."
+            </p>
+            <p class="testimonial-author">— Security Consultant, Big 4</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Challenge Section -->
+    <section class="section" id="challenge">
+      <div
+        class="section-bg"
+        style="
+          background-image: url('https://destcert.com/wp-content/uploads/2025/04/gradient-bg.png');
+        "
+      ></div>
+      <div class="container section-content">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">
+            <span class="gradient-gold">Everyone's Talking About AI Security.</span> Almost Nobody's Certified In It.
+          </h2>
+          <p class="section-subtitle">
+            AI is spreading across your organization. Governance is not keeping
+            up. When something goes wrong, people will ask why the security
+            leadership didn't see it coming.
+          </p>
+        </div>
+        <p style="max-width: 800px; margin: 0 auto 24px; text-align: center">
+          You may see the risks. But do you know how to manage them at the
+          leadership level? And even if you do, do you have the credibility to
+          make people listen?
+        </p>
+        <p style="max-width: 800px; margin: 0 auto 24px; text-align: center">
+          Right now, almost no one holds AAISM; the only AI security management
+          certification. That means you can easily become the leader of AI
+          security in your organization.
+        </p>
+        <div class="highlight-panel">
+          <p>
+            AAISM is new. Study materials are rare and inconsistent. Even the
+            exam objectives are unclear to most people. We built the AAISM
+            MasterClass to give you a direct, structured path to lead AI
+            security.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transition -->
+    <section class="section" style="padding: 40px 0; background: rgba(255, 255, 255, 0.02);">
+      <div class="container">
+        <h2 style="text-align: center; font-size: 2rem">
+          Here's everything included in the AAISM MasterClass:
+        </h2>
+      </div>
+    </section>
+
+    <!-- What's Included - Bento Grid -->
+    <section class="section" id="features" style="background: rgba(255, 255, 255, 0.02);">
+      <div
+        class="section-bg"
+        style="
+          background-image: url('https://destcert.com/wp-content/uploads/2023/02/img-bg-2-scaled-1.jpg');
+        "
+      ></div>
+      <div class="container section-content">
+        <div class="bento-grid">
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-purple">
+              <i class="fas fa-video"></i>
+            </div>
+            <h3 class="bento-title">Focused Video Lessons</h3>
+            <p class="bento-text">
+              Video lessons taught by Joseph Zefrani, covering every AAISM exam
+              objective. Each lesson breaks down exactly what you need to know
+              without the fluff.
+            </p>
+          </div>
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-gold">
+              <i class="fas fa-question-circle"></i>
+            </div>
+            <h3 class="bento-title">Practice Questions</h3>
+            <p class="bento-text">
+              Practice questions designed to mirror the scenario-based format
+              ISACA actually uses, so nothing catches you off guard on test day.
+            </p>
+          </div>
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-pink">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3 class="bento-title">Mobile Flashcard App</h3>
+            <p class="bento-text">
+              Mobile flashcard app with AI security terms you can study
+              anywhere. The app tracks what you know and what needs more work,
+              so every session counts.
+            </p>
+          </div>
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-purple">
+              <i class="fas fa-comments"></i>
+            </div>
+            <h3 class="bento-title">Weekly Live Q&A Sessions</h3>
+            <p class="bento-text">
+              Weekly live Q&A sessions where you get direct answers from our
+              instructors. If something isn't clicking, this is where you get
+              unstuck fast.
+            </p>
+          </div>
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-gold">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3 class="bento-title">Adaptive Study System</h3>
+            <p class="bento-text">
+              Adaptive study system that builds your personal study plan and
+              updates it as you progress, so you're never wasting time on things
+              you already know.
+            </p>
+          </div>
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-pink">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <h3 class="bento-title">Personal Mentoring</h3>
+            <p class="bento-text">
+              Personal mentoring and exam strategy sessions for Preferred and
+              Premier students. Get focused guidance on your specific gaps, a
+              customized study plan, and proven exam strategies from instructors
+              who've helped thousands pass.
+            </p>
+          </div>
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-purple">
+              <i class="fas fa-toolbox"></i>
+            </div>
+            <h3 class="bento-title">Practical AI Security Toolkit</h3>
+            <p class="bento-text">
+              Practical AI security toolkit with real-world tools you can use
+              beyond the exam. More on that below.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Adaptive Learning System -->
+    <section class="section">
+      <div
+        class="section-bg"
+        style="
+          background-image: url('https://destcert.com/wp-content/uploads/2023/08/mini-masterclass-bg-4.png');
+        "
+      ></div>
+      <div class="container section-content">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">
+            Stop Studying Harder. <span class="gradient-purple">Start Studying Smarter.</span>
+          </h2>
+          <p class="section-subtitle">
+            Most AAISM candidates spend too much time on material they already
+            know and not enough on the concepts that will actually show up on
+            the exam. Our adaptive learning system fixes that.
+          </p>
+        </div>
+
+        <div class="video-container">
+          <div class="video-player">
+            <div class="play-button">
+              <i class="fas fa-play"></i>
+            </div>
+            <div class="video-label">
+              <i class="fas fa-film"></i> Our MasterClass Explained
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-bottom: 24px">Here's how it works:</h3>
+        <p style="margin-bottom: 24px">
+          When you complete assessments, work through flashcards, or take
+          practice exams, the system identifies where your AI security
+          management knowledge has gaps. Your personalized course plan updates
+          to reflect exactly what still needs work, so every study session moves
+          you forward.
+        </p>
+
+        <div class="highlight-panel">
+          <h3>Get a question wrong? The system immediately gives you:</h3>
+          <ul class="check-list">
+            <li>
+              <i class="fas fa-check"></i> A clear explanation of the correct
+              answer within an AI security management context
+            </li>
+            <li>
+              <i class="fas fa-check"></i> The AAISM MasterClass video for that
+              concept
+            </li>
+            <li>
+              <i class="fas fa-check"></i> A detailed topic breakdown with notes
+              on what ISACA is actually testing
+            </li>
+            <li>
+              <i class="fas fa-check"></i> Targeted flashcards for the AI
+              security terms and frameworks involved
+            </li>
+            <li>
+              <i class="fas fa-check"></i> A MindMap video showing how that
+              concept fits into the bigger picture
+            </li>
+            <li>
+              <i class="fas fa-check"></i> Links to relevant ISACA materials and
+              additional AI security references if you want to dig deeper into
+              the topic
+            </li>
+            <li>
+              <i class="fas fa-check"></i> Access to the chat to ask questions
+              about how this applies to your real work
+            </li>
+          </ul>
+        </div>
+
+        <h3 style="margin: 48px 0 24px">Always Know What to Study Next</h3>
+        <p style="margin-bottom: 24px">
+          The system builds your daily study schedule around your chosen
+          timeline. Open your dashboard each day and see exactly what to cover,
+          ranked by priority. If you miss a session, it shows you what needs
+          attention so you can pick up right where you left off.
+        </p>
+        <p style="font-style: italic; color: var(--text)">
+          No planning required. Just show up and follow the plan.
+        </p>
+      </div>
+    </section>
+
+    <!-- Study Timeline -->
+    <section class="section" style="background: rgba(255, 255, 255, 0.02);">
+      <div class="container">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">Study at <span class="gradient-gold">Whatever Pace Works for You</span></h2>
+          <p class="section-subtitle">
+            The AAISM MasterClass fits around your life, not the other way
+            around. Whether you have a week or a few months, the system keeps
+            you on track.
+          </p>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-item">
+            <div class="timeline-icon">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <div class="timeline-content">
+              <h3>1 Week - Full immersion</h3>
+              <p>
+                Clear your schedule and you can work through the entire AAISM
+                curriculum in a week. Demanding, but absolutely achievable for
+                professionals who can dedicate the time.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="timeline-content">
+              <h3>4-10 Weeks - Steady progress</h3>
+              <p>
+                The most popular pace for working security professionals. Enough
+                time to absorb the material thoroughly without putting everything
+                else on hold.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+            <div class="timeline-content">
+              <h3>A Few Months - Fit it in where you can</h3>
+              <p>
+                If your role doesn't allow for large study blocks, this is your
+                path. Study in the pockets of time you have and let the system
+                keep you on track.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 48px">
+          <i class="fas fa-clock"></i>
+          <p>
+            <strong
+              >The system provides a study schedule based on your chosen
+              pace.</strong
+            >
+            You always know exactly what to study and when, regardless of which
+            timeline you select.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comprehensive Study Materials -->
+    <section class="section">
+      <div
+        class="section-bg"
+        style="
+          background-image: url('https://destcert.com/wp-content/uploads/2025/02/bg-teachers-section.png');
+        "
+      ></div>
+      <div class="container section-content">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">
+            <span class="gradient-purple">One System. Every Resource.</span> Zero Gaps.
+          </h2>
+          <p class="section-subtitle">
+            Passing AAISM requires the right materials in the right order. We've
+            put everything you need into one organized system so you can focus
+            entirely on learning.
+          </p>
+        </div>
+
+        <div class="content-row">
+          <div>
+            <h3 style="margin-bottom: 20px">Our AAISM Study Guide</h3>
+            <p>
+              The ISACA exam materials are thorough, but they're not always easy
+              to work through, especially on a topic as new as AI security
+              management where the concepts don't always have clear precedents
+              in traditional security training. Reading through dense official
+              documentation while trying to connect it to real exam objectives
+              is an inefficient way to prepare, and most candidates don't have
+              time to waste.
+            </p>
+            <p style="margin-top: 16px">
+              Our AAISM study guide cuts through that. We wrote it specifically
+              around the exam objectives, with a focus on management-level
+              application rather than technical depth. It explains how AI
+              governance frameworks work in practice, how to think through AI
+              risk decisions the way ISACA expects, and exactly what you need to
+              know for every domain. Clear, focused, and built for security
+              professionals who already have a strong foundation and need to
+              build specifically on it.
+            </p>
+          </div>
+          <div class="content-visual">
+            <div class="bento-icon bento-icon-purple" style="margin: 0 auto 20px;">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3 style="text-align: center;">Comprehensive Study Guide</h3>
+            <p style="text-align: center; margin-top: 12px;">Designed around exam objectives with management-level focus</p>
+          </div>
+        </div>
+
+        <div class="content-row reverse">
+          <div class="content-visual">
+            <div class="bento-icon bento-icon-gold" style="margin: 0 auto 20px;">
+              <i class="fas fa-edit"></i>
+            </div>
+            <h3 style="text-align: center;">Interactive Workbook</h3>
+            <p style="text-align: center; margin-top: 12px;">With QR codes linking directly to video lessons</p>
+          </div>
+          <div>
+            <h3 style="margin-bottom: 20px">Our Workbook</h3>
+            <p>
+              The workbook turns studying from a passive activity into an active
+              one. It follows the MasterClass structure exactly, giving you a
+              clean place to take notes and work through material in a way that
+              actually reinforces it. No reorganizing your notes to match the
+              curriculum. No hunting for where you left off.
+            </p>
+            <p style="margin-top: 16px">
+              The feature our students rely on most: QR codes throughout the
+              workbook link directly to the video covering that topic. It's a
+              small thing that makes a real difference when you're trying to
+              move between reading and watching without losing momentum.
+            </p>
+          </div>
+        </div>
+
+        <div class="content-row">
+          <div>
+            <h3 style="margin-bottom: 20px">Flashcard App</h3>
+            <p>
+              AI security management comes with a heavy vocabulary load:
+              frameworks, governance models, risk terminology, incident response
+              concepts. Knowing these terms cold is part of passing the exam,
+              and the only way to get there is consistent, repeated exposure
+              over time.
+            </p>
+            <p style="margin-top: 16px">
+              Our flashcard app makes that process as efficient as possible.
+              Available on iOS and Android, it tracks your progress across every
+              session and connects to your MasterClass account. The more you use
+              it, the more it focuses your attention on what still needs work
+              rather than terms you've already locked in. Use it for five
+              minutes between meetings or an hour on a Sunday morning. Either
+              way, every session builds toward exam readiness.
+            </p>
+          </div>
+          <div class="content-visual">
+            <div class="bento-icon bento-icon-pink" style="margin: 0 auto 20px;">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3 style="text-align: center;">Mobile Flashcard App</h3>
+            <p style="text-align: center; margin-top: 12px;">iOS & Android with intelligent progress tracking</p>
+          </div>
+        </div>
+
+        <div class="content-row reverse">
+          <div class="content-visual">
+            <div class="bento-icon bento-icon-purple" style="margin: 0 auto 20px;">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <h3 style="text-align: center;">MindMap Videos</h3>
+            <p style="text-align: center; margin-top: 12px;">Visual connection of all AAISM concepts and domains</p>
+          </div>
+          <div>
+            <h3 style="margin-bottom: 20px">MindMap Videos</h3>
+            <p>
+              AAISM doesn't test knowledge in isolation. The exam expects you to
+              understand how AI governance, risk management, security controls,
+              and compliance requirements interact as a system. Candidates who
+              study each domain separately often find themselves unprepared for
+              questions that require connecting concepts across domains.
+            </p>
+            <p style="margin-top: 16px">
+              Our MindMap videos are specifically designed to build that
+              connected understanding. They show you how every piece of the
+              AAISM framework relates to every other piece, so when you
+              encounter a complex scenario on the exam, you're thinking across
+              the full picture rather than searching for the right isolated
+              answer.
+            </p>
+            <p style="margin-top: 16px; font-style: italic">
+              Keep them on your desk after certification. They're a useful
+              reference for the actual work too.
+            </p>
+          </div>
+        </div>
+
+        <div class="highlight-panel" style="margin-top: 60px;">
+          <h3>Built for Professionals on the Move</h3>
+          <p>
+            You're not going to study in long uninterrupted blocks every day.
+            You're going to find time where you can, and you need a system that
+            works with that rather than against it.
+          </p>
+          <p style="margin-top: 16px">
+            The entire AAISM MasterClass is optimized for mobile and syncs
+            across all your devices automatically. Start a lesson at your desk,
+            finish it on your phone. Run through flashcards during a commute.
+            Take a practice exam on a Saturday morning. Your progress stays
+            current no matter how or where you study.
+          </p>
+          <p style="margin-top: 24px; font-weight: 600; color: var(--text)">
+            Everything organized, everything included, everything accessible
+            from day one. No additional purchases, no scattered resources, no
+            gaps.
+          </p>
+          <p style="margin-top: 16px; font-size: 0.9rem; font-style: italic">
+            P.S. Preferred and Premier students get a branded pen too. When we
+            say you get everything, we mean it.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expert Instruction -->
+    <section class="section" style="background: rgba(255, 255, 255, 0.02);">
+      <div class="container">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">
+            Taught by <span class="gradient-gold">Security Experts.</span> Guided by <span class="gradient-gold">Industry Veterans.</span>
+          </h2>
+        </div>
+
+        <div class="instructor-grid">
+          <div class="instructor-card">
+            <div class="instructor-avatars">
+              <div class="avatar">JZ</div>
+            </div>
+            <div class="instructor-info">
+              <h3>Joseph Zefrani</h3>
+              <p>
+                Joseph holds both CISSP and AAISM credentials; making him one of
+                very few security professionals certified in AI security
+                management. What makes him effective isn't just what he knows.
+                It's how he teaches. He takes concepts that feel abstract on paper
+                and makes them click, which matters a lot when you're working
+                through a certification as new and complex as AAISM.
+              </p>
+            </div>
+          </div>
+
+          <div class="instructor-card">
+            <div class="instructor-avatars">
+              <div class="avatar gold">RW</div>
+              <div class="avatar gold">JB</div>
+            </div>
+            <div class="instructor-info">
+              <h3>Rob Witcher and John Berti</h3>
+              <p>
+                The AAISM MasterClass is built on the same foundation that has
+                helped thousands of security professionals pass CISSP, CCSP, and
+                CISM. Rob brings over 20 years of hands-on security, privacy, and
+                cloud assurance experience, from breach response to enterprise
+                security strategy to hundreds of certification courses delivered
+                globally. John co-authored the best-selling Official ISC2 Guide to
+                the CISSP Exam and has contributed directly to developing official
+                certification materials. Their depth of experience shapes every
+                decision we make about how this MasterClass is structured and what
+                it prepares you for.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header" style="margin-top: 80px;">
+          <h3>See How Joseph Teaches AAISM</h3>
+          <p class="section-subtitle">
+            Don't take our word for it. Watch Joseph break down AI security
+            management concepts across different AAISM domains. You'll see how
+            he takes frameworks that feel abstract on paper and makes them
+            immediately applicable to real-world scenarios.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="video-player">
+            <div class="play-button">
+              <i class="fas fa-play"></i>
+            </div>
+            <div class="video-label">Domain 1 - AI Governance</div>
+          </div>
+          <div class="video-player">
+            <div class="play-button">
+              <i class="fas fa-play"></i>
+            </div>
+            <div class="video-label">Domain 2 - AI Risk Management</div>
+          </div>
+          <div class="video-player">
+            <div class="play-button">
+              <i class="fas fa-play"></i>
+            </div>
+            <div class="video-label">Domain 3 - AI Security Program</div>
+          </div>
+        </div>
+
+        <p style="text-align: center; margin-top: 32px; font-style: italic">
+          This is how every lesson in the AAISM MasterClass is taught—clear,
+          focused, and built for security professionals who need to understand
+          AI security management at the leadership level.
+        </p>
+      </div>
+    </section>
+
+    <!-- Personal Support -->
+    <section class="section">
+      <div
+        class="section-bg"
+        style="
+          background-image: url('https://destcert.com/wp-content/uploads/2023/01/vertical-destcert-background-1.png');
+        "
+      ></div>
+      <div class="container section-content">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">You're <span class="gradient-purple">Never Studying Alone</span></h2>
+          <p class="section-subtitle">
+            Self-paced doesn't mean alone. Here's the support you get:
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-purple">
+              <i class="fas fa-video"></i>
+            </div>
+            <h3 class="bento-title">Weekly Live Q&A Sessions</h3>
+            <p class="bento-text">
+              Every week, at least one of our expert instructors shows up live
+              to answer your questions directly. Stuck on an AI governance
+              concept? Not sure how a framework applies to a real scenario?
+              Bring it to the call. We stay on as long as there are questions,
+              so you're never left waiting until next week to get unstuck.
+            </p>
+          </div>
+
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-gold">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h3 class="bento-title">Email Support</h3>
+            <p class="bento-text">
+              Sometimes you have a quick question between sessions and you
+              just need an answer. Reach out anytime and our team will get
+              back to you.
+            </p>
+          </div>
+
+          <div class="bento-item">
+            <div class="bento-icon bento-icon-pink">
+              <i class="fab fa-discord"></i>
+            </div>
+            <h3 class="bento-title">Discord Community</h3>
+            <p class="bento-text">
+              You're not the only one working toward AAISM certification. Our
+              Discord gives you a place to ask questions, share progress, and
+              learn from people going through the same process. Sometimes the
+              most useful perspective comes from someone who just figured out
+              the thing you're stuck on.
+            </p>
+          </div>
+
+          <div class="bento-item large">
+            <div class="bento-icon bento-icon-purple">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <h3 class="bento-title">1-on-1 Mentoring for Preferred and Premier Students</h3>
+            <p class="bento-text">
+              Preferred and Premier MasterClass students get direct access to
+              personal mentoring sessions. If you want focused attention on
+              your specific gaps, a study plan built around your schedule, or
+              just a straight answer from someone who's guided hundreds of
+              professionals through this process, this is where that happens.
+              Your mentor works with you to identify exactly where you need
+              the most help, adjusts your approach based on how you learn
+              best, and gives you the exam strategies that have worked for
+              thousands of successful candidates.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BONUSES -->
+    <section class="section" style="background: rgba(255, 255, 255, 0.02);">
+      <div class="container">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">
+            <span class="gradient-gold">Tools That Make You Effective</span> From Day One
+          </h2>
+          <p class="section-subtitle">
+            The AAISM MasterClass doesn't just prepare you for the exam. It
+            prepares you for the work that comes after. Enrolled students get
+            four practical tools you can use from day one on the job.
+          </p>
+        </div>
+
+        <div class="bonus-grid">
+          <div class="bonus-card">
+            <div class="bonus-icon-large">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <div>
+              <div class="bonus-number">Bonus #1</div>
+              <h3 class="bonus-title">AI Data Security & Privacy Checklist</h3>
+              <p class="bonus-description">
+                Every new AI project brings a familiar headache: endless
+                meetings trying to figure out whether your team is handling data
+                correctly. Legal wants answers, leadership wants progress, and
+                you're left digging through privacy frameworks and compliance
+                docs just to make sure you don't accidentally violate a
+                regulation. With this one-page checklist, you'll never have to
+                start from scratch again. It breaks down exactly what to verify,
+                from consent and anonymization to retention and deletion, so you
+                can confidently sign off on data handling and keep projects
+                moving without fear of compliance missteps.
+              </p>
+            </div>
+          </div>
+
+          <div class="bonus-card">
+            <div class="bonus-icon-large">
+              <i class="fas fa-tasks"></i>
+            </div>
+            <div>
+              <div class="bonus-number">Bonus #2</div>
+              <h3 class="bonus-title">
+                Vendor/Third-Party AI Risk Evaluation Guide
+              </h3>
+              <p class="bonus-description">
+                Procurement drops an AI vendor proposal on your desk and wants a
+                decision by Friday, but no one can tell if the model is secure,
+                compliant, or even explainable. You waste hours trying to invent
+                a review process or chase down the right technical questions.
+                This guide gives you a ready-made framework to evaluate any AI
+                vendor as fast as possible. It tells you exactly what to ask
+                about model training, data sourcing, bias, and security controls
+                so you can deliver a defensible risk assessment in one call and
+                avoid getting blamed later for a vendor-caused breach or
+                compliance failure.
+              </p>
+            </div>
+          </div>
+
+          <div class="bonus-card">
+            <div class="bonus-icon-large">
+              <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <div>
+              <div class="bonus-number">Bonus #3</div>
+              <h3 class="bonus-title">AI Threats Quick Reference</h3>
+              <p class="bonus-description">
+                Most executives don't understand AI-specific threats, and you're
+                stuck translating complex attack vectors into plain language
+                every time budget discussions come up. It's hard to get buy-in
+                when leadership doesn't even know what the risks are. This
+                reference turns confusion into clarity. It lists the most
+                relevant AI threats from data poisoning to model inversion and
+                explains them in straightforward language that resonates with
+                non-technical stakeholders. Use it in meetings to get faster
+                decisions, stronger support, and real security investments.
+              </p>
+            </div>
+          </div>
+
+          <div class="bonus-card">
+            <div class="bonus-icon-large">
+              <i class="fas fa-ban"></i>
+            </div>
+            <div>
+              <div class="bonus-number">Bonus #4</div>
+              <h3 class="bonus-title">"Fast Fail" Rules</h3>
+              <p class="bonus-description">
+                AI projects can move dangerously fast. By the time you spot a
+                red flag, it's often too late. Maybe someone's about to train on
+                customer data without encryption or deploy an untested model to
+                production just to see what happens. You know it's wrong, but
+                you need something concrete to point to. These one-page rules
+                give you instant authority to stop unsafe projects before they
+                create compliance, privacy, or ethical disasters. Print and post
+                them where your team works, so everyone knows what crosses the
+                line and you can shut down high-risk proposals before they
+                become tomorrow's headline.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who This Is For -->
+    <section class="section">
+      <div
+        class="section-bg"
+        style="
+          background-image: url('https://destcert.com/wp-content/uploads/2023/02/background-rectangle-gradient-destcert-1.png');
+        "
+      ></div>
+      <div class="container section-content">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">
+            This Is for Security Professionals Ready to <span class="gradient-purple">Lead AI Security</span>
+          </h2>
+          <p class="section-subtitle">
+            AAISM is the credential that positions you to own AI security
+            leadership in your organization. It's built for experienced security
+            professionals who see where AI security is headed and want to be the
+            one driving it.
+          </p>
+        </div>
+
+        <div class="highlight-panel">
+          <h3 style="margin-bottom: 24px">You need AAISM if:</h3>
+          <ul class="check-list">
+            <li>
+              <i class="fas fa-check"></i> AI is being deployed across your
+              organization and no one is managing the security risks properly;
+              you want the authority to change that
+            </li>
+            <li>
+              <i class="fas fa-check"></i> You understand AI security threats
+              but lack the credentials to get leadership buy-in; you need proof
+              they'll take seriously
+            </li>
+            <li>
+              <i class="fas fa-check"></i> You're competing for leadership
+              positions; and AAISM separates you from every other candidate
+            </li>
+            <li>
+              <i class="fas fa-check"></i> You advise organizations on security
+              strategy; and clients increasingly expect AI security expertise
+            </li>
+            <li>
+              <i class="fas fa-check"></i> You want to become the AI security
+              expert before your organization looks outside to hire one
+            </li>
+            <li>
+              <i class="fas fa-check"></i> You hold CISSP or CISM and see AI
+              security as the next critical specialization
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-box" style="margin-top: 48px">
+          <i class="fas fa-info-circle"></i>
+          <p>
+            <strong>A note on prerequisites:</strong> To become AAISM certified,
+            you need to hold either CISSP or CISM. You can enroll in the
+            MasterClass and pass the exam while working toward those
+            certifications, but you'll need one of them to complete the
+            certification process.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing-section" id="pricing" style="background: rgba(255, 255, 255, 0.02);">
+      <div class="container section-content">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">Choose Your <span class="gradient-gold">AAISM MasterClass Plan</span></h2>
+          <p class="section-subtitle">
+            Three plans to match where you are and what you need. All three give
+            you full access to the AAISM MasterClass, study materials, and
+            everything required to pass the exam.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-tier">Standard</div>
+            <div class="pricing-description">Everything you need to pass</div>
+            <div class="pricing-amount">$997</div>
+            <ul class="pricing-features">
+              <li>
+                <i class="fas fa-check"></i> Full AAISM MasterClass access
+              </li>
+              <li>
+                <i class="fas fa-check"></i> All video lessons & practice
+                questions
+              </li>
+              <li><i class="fas fa-check"></i> Mobile flashcard app</li>
+              <li><i class="fas fa-check"></i> Study guide & workbook</li>
+              <li><i class="fas fa-check"></i> MindMap videos</li>
+              <li><i class="fas fa-check"></i> Weekly live Q&A sessions</li>
+              <li><i class="fas fa-check"></i> Discord community access</li>
+              <li><i class="fas fa-check"></i> AI security bonus toolkit</li>
+            </ul>
+            <a
+              href="#enroll"
+              class="btn btn-secondary"
+              style="width: 100%; margin-top: 20px"
+              >Get Started</a
+            >
+          </div>
+
+          <div class="pricing-card featured">
+            <div class="pricing-badge">Most Popular</div>
+            <div class="pricing-tier">Preferred</div>
+            <div class="pricing-description">Standard + personal mentoring</div>
+            <div class="pricing-amount">$1,497</div>
+            <ul class="pricing-features">
+              <li class="highlight">
+                <i class="fas fa-star"></i> Everything in Standard, plus:
+              </li>
+              <li class="highlight">
+                <i class="fas fa-star"></i> 1-on-1 personal mentoring sessions
+              </li>
+              <li class="highlight">
+                <i class="fas fa-star"></i> Customized study plan
+              </li>
+              <li class="highlight">
+                <i class="fas fa-star"></i> Personalized exam strategies
+              </li>
+              <li><i class="fas fa-check"></i> Priority email support</li>
+              <li><i class="fas fa-check"></i> Branded DestCert pen</li>
+            </ul>
+            <a
+              href="#enroll"
+              class="btn btn-primary"
+              style="width: 100%; margin-top: 20px"
+              >Get Started</a
+            >
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-tier">Premier</div>
+            <div class="pricing-description">Maximum support & guidance</div>
+            <div class="pricing-amount">$2,497</div>
+            <ul class="pricing-features">
+              <li class="highlight">
+                <i class="fas fa-star"></i> Everything in Preferred, plus:
+              </li>
+              <li class="highlight">
+                <i class="fas fa-star"></i> Extended mentoring access
+              </li>
+              <li class="highlight">
+                <i class="fas fa-star"></i> Career strategy consultation
+              </li>
+              <li><i class="fas fa-check"></i> Direct instructor access</li>
+              <li><i class="fas fa-check"></i> Priority scheduling</li>
+            </ul>
+            <a
+              href="#enroll"
+              class="btn btn-secondary"
+              style="width: 100%; margin-top: 20px"
+              >Get Started</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pass Guarantee -->
+    <section class="guarantee-section">
+      <div
+        class="section-bg"
+        style="
+          background-image: url('https://destcert.com/wp-content/uploads/2024/10/cissp-guarantee-bg-scaled.jpg');
+        "
+      ></div>
+      <div class="container section-content">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">Our Commitment to <span class="gradient-purple">Your Success</span></h2>
+        </div>
+
+        <div class="guarantee-content">
+          <div class="guarantee-badge">
+            <i class="fas fa-award"></i>
+          </div>
+          <div style="text-align: center;">
+            <p style="margin-bottom: 24px; font-size: 1.1rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+              We can't guarantee you'll pass the AAISM exam. What we can
+              guarantee is that you'll have the best possible chance of passing
+              on your first attempt, and that we won't leave you alone if you
+              don't.
+            </p>
+            <p style="margin-bottom: 40px; font-size: 1.05rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+              Only a small minority of our students need to retake the exam.
+              When it happens, it's usually one of two things: nerves getting
+              the best of you on exam day, or the exam zeroing in on a weak
+              area. We prepare you for both. But if you still don't pass, here's
+              what we provide:
+            </p>
+            <div style="background: rgba(104, 65, 251, 0.08); border: 1px solid rgba(176, 65, 250, 0.25); border-radius: 24px; padding: 48px; max-width: 800px; margin: 0 auto 32px;">
+              <ul class="check-list" style="text-align: left;">
+                <li>
+                  <i class="fas fa-check"></i> A 1-on-1 debrief call to work
+                  through what happened and build a plan
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> A personalized study plan targeting
+                  the specific areas that need work
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Full access to retake the entire
+                  MasterClass at no additional cost
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Continued access to all study
+                  materials for as long as you need them
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Weekly live Q&A sessions to keep
+                  working through the material
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Ongoing mentoring support to get
+                  you across the line for Preferred and Premier students
+                </li>
+              </ul>
+            </div>
+            <p style="margin-top: 32px; font-weight: 700; font-size: 1.2rem; color: var(--text);">
+              We're in this with you until you're certified.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq" style="background: rgba(255, 255, 255, 0.02);">
+      <div class="container">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;"><span class="gradient-gold">Frequently Asked</span> Questions</h2>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>How long does it take to pass the AAISM exam?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                It depends on your pace and how much time you can dedicate each
+                day. Most working security professionals complete the
+                MasterClass in 4-10 weeks. If you can fully commit, some people
+                get through it in as little as a week. The system builds your
+                schedule around whatever timeline you choose.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span
+                >How quickly do professionals see career results after getting
+                AAISM certified?</span
+              >
+              <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                It varies, but AAISM is still a new certification with very few
+                holders, which works in your favor. Professionals who earn it
+                early are positioning themselves before the market gets crowded.
+                Many find that the credential opens conversations with
+                leadership immediately, since most organizations are actively
+                looking for someone who can own AI security and very few people
+                are qualified to do it yet.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>What's included in the AAISM MasterClass?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Everything you need to pass the exam is included from day one:
+                video lessons covering every AAISM exam objective, practice
+                questions that mirror the actual exam format, a mobile flashcard
+                app, our study guide, workbook with QR codes linking to videos,
+                MindMap videos, weekly live Q&A sessions, and your AI security
+                bonus toolkit. Preferred and Premier plan students also get
+                access to 1-on-1 mentoring.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Do I need CISSP or CISM before I can start?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                No. You can enroll in the MasterClass and take the exam at any
+                point. However, to formally apply for AAISM certification,
+                you'll need to hold either CISSP or CISM. If you're still
+                working toward one of those, you can prepare for and pass the
+                AAISM exam now and apply for certification once you have your
+                prerequisite in hand.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>How much support will I get?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Lots. Every week you have access to live Q&A sessions where at
+                least one of our instructors answers questions directly. You can
+                also reach us by email anytime. Preferred and Premier students
+                get personal 1-on-1 mentoring on top of that. And our Discord
+                community gives you access to other candidates who are working
+                through the same material.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>What if I don't pass on my first attempt?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                We stay with you. You'll get a 1-on-1 debrief call, a
+                personalized study plan targeting your weak areas, full access
+                to retake the MasterClass at no extra cost, and continued access
+                to all study materials and weekly Q&A sessions for as long as
+                you need them.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Can I study on my phone?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes. The entire MasterClass is mobile-optimized and syncs across
+                all your devices automatically. Start a lesson at your desk,
+                pick it up on your phone. Your progress stays current no matter
+                where you study.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="section" id="enroll">
+      <div
+        class="section-bg"
+        style="
+          background-image: url('https://destcert.com/wp-content/uploads/2025/02/ccsp-badge-bg.png');
+        "
+      ></div>
+      <div class="container section-content">
+        <div class="section-header">
+          <h2 style="color: #E6E7EA;">
+            Start Building Your <span class="gradient-purple">AI Security Expertise</span> Today
+          </h2>
+          <p class="section-subtitle">
+            The window to become one of the first certified AI security experts
+            is open right now. The moment you enroll, you have everything you
+            need to get started.
+          </p>
+        </div>
+
+        <div class="highlight-panel">
+          <h3 style="margin-bottom: 24px">
+            Within minutes of enrolling you can:
+          </h3>
+          <ul class="check-list">
+            <li>
+              <i class="fas fa-check"></i> Access the full AAISM MasterClass
+              immediately
+            </li>
+            <li><i class="fas fa-check"></i> Start watching video lessons</li>
+            <li>
+              <i class="fas fa-check"></i> Begin working through practice
+              questions and flashcards
+            </li>
+            <li>
+              <i class="fas fa-check"></i> Download your four bonus AI security
+              tools; so you're prepared for the work that comes after
+              certification
+            </li>
+          </ul>
+        </div>
+
+        <p style="max-width: 800px; margin: 32px auto; text-align: center">
+          Don't wait on this one. AI security roles are being created faster
+          than qualified professionals can fill them, and the candidates who get
+          certified early will have a significant advantage over those who wait
+          until AAISM becomes a standard requirement.
+        </p>
+
+        <div class="info-box" style="margin-bottom: 40px">
+          <i class="fas fa-briefcase"></i>
+          <p>
+            <strong>Need your organization to cover the cost?</strong> We
+            provide everything you need to make the case, including
+            documentation outlining learning objectives, exam outcomes, and
+            career development value. Most security managers approve AI security
+            training quickly once they see what the credential represents and
+            how few people in their organization currently hold it.
+          </p>
+        </div>
+
+        <p
+          style="
+            text-align: center;
+            margin-bottom: 32px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text);
+          "
+        >
+          The expertise you build starts working for you immediately, not just
+          after you pass the exam.
+        </p>
+
+        <div class="btn-group" style="justify-content: center">
+          <a href="#pricing" class="btn btn-primary">
+            <i class="fas fa-graduation-cap"></i>
+            Enroll Now
+          </a>
+          <a href="#" class="btn btn-secondary">
+            <i class="fas fa-file-pdf"></i>
+            Download Corporate Approval PDF
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2024 DestCert. All rights reserved. |
+          <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // Fixed navigation on scroll
+      const nav = document.querySelector(".nav");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 100) {
+          nav.classList.add("scrolled");
+        } else {
+          nav.classList.remove("scrolled");
+        }
+      });
+
+      // FAQ accordion
+      const faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach((item) => {
+        const question = item.querySelector(".faq-question");
+        question.addEventListener("click", () => {
+          item.classList.toggle("active");
+        });
+      });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
